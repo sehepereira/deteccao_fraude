@@ -56,9 +56,13 @@ F1-score: 0,59
 
 Suponto as 142 fraudes no teste):
 
-	            XGBoost  	Decisão de modelos
-Fraudes pegas	 107             116
-Alarmes falsos	  6              136
+XGBoost  	
+Fraudes pegas	 107
+Alarmes falsos	  6 
+
+Decisão de modelos
+Fraudes pegas	 116
+Alarmes falsos	 136
 
 Tivemos 9 fraudes mais sendo pegas por 130 alarmes falsos é quase para cada nova transação 14 alarmes falsos.
 
